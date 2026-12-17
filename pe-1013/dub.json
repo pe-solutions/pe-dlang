@@ -1,0 +1,10 @@
+{
+	"name": "pe-1013",
+	"description": "Sum 25 Divisors.",
+	"authors": [
+		"menjaraz"
+	],
+	"dependencies": {
+		"pe-common": {"path": "../pe-common"}
+	}
+}

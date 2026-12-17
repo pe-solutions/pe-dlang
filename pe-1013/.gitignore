@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/pe-1013
+pe-1013.so
+pe-1013.dylib
+pe-1013.dll
+libpe-1013.a
+pe-1013.a
+pe-1013.lib
+pe-1013-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
